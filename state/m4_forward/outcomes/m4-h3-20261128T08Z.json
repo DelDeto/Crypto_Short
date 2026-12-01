@@ -1,0 +1,100 @@
+{
+  "protocol_hash": "c8f02e52a40d66cc4d08031edda7847fcf899f4a790e2ddac7c62d445702e892",
+  "hypothesis_id": "M4_H3_RELATIVE_WEAKNESS_MOMENTUM_EXHAUSTION_V1",
+  "source_batch_id": "20261128T08Z",
+  "source_snapshot_sha256": "d19f4cba53d85f6416bd6463486f69d39c6812bd111707fdcf1b22d9826715eb",
+  "source_signal_time_utc": "2026-11-28T08:00:00+00:00",
+  "capture_finished_before_entry": true,
+  "settled_at_utc": "2026-12-01T02:05:27.969740+00:00",
+  "outcome_status": "COMPLETE",
+  "outcome_count": 3,
+  "outcome_rows": [
+    {
+      "symbol": "PORTAL_USDT",
+      "signal_time_utc": "2026-11-28T08:00:00+00:00",
+      "entry_reference_open_utc": "2026-11-28T09:00:00+00:00",
+      "status": "OK",
+      "matched_control_count": 0,
+      "matched_control_symbols": [],
+      "h3_capture_features": {
+        "prior18_pct": 236.561743,
+        "last6_pct": -60.743405,
+        "relative6_pp": -60.152635,
+        "return24_pct": 32.12268,
+        "asof_quote_turnover24_usdt": 16832626.84
+      },
+      "reference_entry_open": 0.01588,
+      "short_24h_pct": 12.468514,
+      "mfe_24h_pct": 15.11335,
+      "mae_24h_pct": 4.030227,
+      "short_48h_pct": 17.31738,
+      "mfe_48h_pct": 20.59194,
+      "mae_48h_pct": 4.030227
+    },
+    {
+      "symbol": "SKY_USDT",
+      "signal_time_utc": "2026-11-28T08:00:00+00:00",
+      "entry_reference_open_utc": "2026-11-28T09:00:00+00:00",
+      "status": "OK",
+      "matched_control_count": 3,
+      "matched_control_symbols": [
+        "KAVA_USDT",
+        "SNXX_USDT",
+        "VELVET_USDT"
+      ],
+      "h3_capture_features": {
+        "prior18_pct": 12.241416,
+        "last6_pct": -5.624169,
+        "relative6_pp": -5.033398,
+        "return24_pct": 5.928769,
+        "asof_quote_turnover24_usdt": 4129221.84
+      },
+      "reference_entry_open": 0.05001,
+      "short_24h_pct": 9.418116,
+      "mfe_24h_pct": 10.137972,
+      "mae_24h_pct": 5.378924,
+      "short_48h_pct": 3.319336,
+      "mfe_48h_pct": 10.937812,
+      "mae_48h_pct": 5.378924,
+      "matched_control_short_24h_pct": 3.645335,
+      "paired_edge_24h_pp": 5.772781,
+      "matched_control_short_48h_pct": -3.700965,
+      "paired_edge_48h_pp": 7.020301
+    },
+    {
+      "symbol": "THE_USDT",
+      "signal_time_utc": "2026-11-28T08:00:00+00:00",
+      "entry_reference_open_utc": "2026-11-28T09:00:00+00:00",
+      "status": "OK",
+      "matched_control_count": 3,
+      "matched_control_symbols": [
+        "ACE_USDT",
+        "CFG_USDT",
+        "VELVET_USDT"
+      ],
+      "h3_capture_features": {
+        "prior18_pct": 12.971342,
+        "last6_pct": -11.815754,
+        "relative6_pp": -11.224984,
+        "return24_pct": -0.377074,
+        "asof_quote_turnover24_usdt": 914809.33
+      },
+      "reference_entry_open": 0.02661,
+      "short_24h_pct": -16.272078,
+      "mfe_24h_pct": 1.653514,
+      "mae_24h_pct": 24.689966,
+      "short_48h_pct": -6.764374,
+      "mfe_48h_pct": 1.653514,
+      "mae_48h_pct": 39.42127,
+      "matched_control_short_24h_pct": 2.504649,
+      "paired_edge_24h_pp": -18.776727,
+      "matched_control_short_48h_pct": 4.645202,
+      "paired_edge_48h_pp": -11.409576
+    }
+  ],
+  "market_errors": {},
+  "source_kind": "MEXC_HISTORICAL_1H_NO_REAL_FILL",
+  "research_only": true,
+  "no_short_orders": true,
+  "no_entry_ranking": true
+}
