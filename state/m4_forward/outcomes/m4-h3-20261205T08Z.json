@@ -1,0 +1,17 @@
+{
+  "protocol_hash": "c8f02e52a40d66cc4d08031edda7847fcf899f4a790e2ddac7c62d445702e892",
+  "hypothesis_id": "M4_H3_RELATIVE_WEAKNESS_MOMENTUM_EXHAUSTION_V1",
+  "source_batch_id": "20261205T08Z",
+  "source_snapshot_sha256": "5aef437791846a8b6c1bd763b743421df2666dd9a072d2f9635b0e1404567687",
+  "source_signal_time_utc": "2026-12-05T08:00:00+00:00",
+  "capture_finished_before_entry": true,
+  "settled_at_utc": "2026-12-07T21:56:03.709791+00:00",
+  "outcome_status": "COMPLETE",
+  "outcome_count": 0,
+  "outcome_rows": [],
+  "market_errors": {},
+  "source_kind": "MEXC_HISTORICAL_1H_NO_REAL_FILL",
+  "research_only": true,
+  "no_short_orders": true,
+  "no_entry_ranking": true
+}
