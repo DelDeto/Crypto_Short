@@ -1,0 +1,25 @@
+{
+  "status": "NOT_CONFIRMED",
+  "duration_days": 60,
+  "research_only": true,
+  "not_untouched_historical_backtest": true,
+  "needs_execution_cost_and_independent_replication": true,
+  "live_promotion": false,
+  "statistics": {
+    "matched_events": 146,
+    "unique_signal_days": 33,
+    "mean_raw_short_48h_pct": 0.242228,
+    "mean_short_48h_minus_20bps_sensitivity": 0.042228,
+    "mean_paired_edge_48h_pp": -2.223065,
+    "day_cluster_bootstrap_95_descriptive": [
+      -6.740975,
+      2.265838
+    ],
+    "positive_days": 15,
+    "positive_day_fraction": 0.4545,
+    "tail_raw_short_p05_pct": -35.907928
+  },
+  "outcome_coverage": 1.0,
+  "snapshot_count": 53,
+  "matched_control_selection": "frozen at capture"
+}
