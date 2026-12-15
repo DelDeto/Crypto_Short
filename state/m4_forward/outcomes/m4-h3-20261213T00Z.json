@@ -1,0 +1,165 @@
+{
+  "protocol_hash": "c8f02e52a40d66cc4d08031edda7847fcf899f4a790e2ddac7c62d445702e892",
+  "hypothesis_id": "M4_H3_RELATIVE_WEAKNESS_MOMENTUM_EXHAUSTION_V1",
+  "source_batch_id": "20261213T00Z",
+  "source_snapshot_sha256": "ce13e246ce9a0642b7da20632d5cb5aacee651f3c22c370fed80edd2aad5bfee",
+  "source_signal_time_utc": "2026-12-13T00:00:00+00:00",
+  "capture_finished_before_entry": true,
+  "settled_at_utc": "2026-12-15T19:52:24.516620+00:00",
+  "outcome_status": "COMPLETE",
+  "outcome_count": 5,
+  "outcome_rows": [
+    {
+      "symbol": "DYM_USDT",
+      "signal_time_utc": "2026-12-13T00:00:00+00:00",
+      "entry_reference_open_utc": "2026-12-13T01:00:00+00:00",
+      "status": "OK",
+      "matched_control_count": 1,
+      "matched_control_symbols": [
+        "RIVER_USDT"
+      ],
+      "h3_capture_features": {
+        "prior18_pct": 16.836158,
+        "last6_pct": -6.286267,
+        "relative6_pp": -5.71542,
+        "return24_pct": 9.491525,
+        "asof_quote_turnover24_usdt": 1879688.55
+      },
+      "reference_entry_open": 0.00987,
+      "short_24h_pct": 9.219858,
+      "mfe_24h_pct": 10.942249,
+      "mae_24h_pct": 4.457953,
+      "short_48h_pct": 19.047619,
+      "mfe_48h_pct": 19.047619,
+      "mae_48h_pct": 4.457953,
+      "matched_control_short_24h_pct": 6.424376,
+      "paired_edge_24h_pp": 2.795482,
+      "matched_control_short_48h_pct": 19.135463,
+      "paired_edge_48h_pp": -0.087844
+    },
+    {
+      "symbol": "EDEN_USDT",
+      "signal_time_utc": "2026-12-13T00:00:00+00:00",
+      "entry_reference_open_utc": "2026-12-13T01:00:00+00:00",
+      "status": "OK",
+      "matched_control_count": 2,
+      "matched_control_symbols": [
+        "RIVER_USDT",
+        "JOE_USDT"
+      ],
+      "h3_capture_features": {
+        "prior18_pct": 10.647821,
+        "last6_pct": -4.109006,
+        "relative6_pp": -3.538158,
+        "return24_pct": 6.101296,
+        "asof_quote_turnover24_usdt": 8648760.28
+      },
+      "reference_entry_open": 0.08898,
+      "short_24h_pct": -51.090133,
+      "mfe_24h_pct": 19.869634,
+      "mae_24h_pct": 56.65318,
+      "short_48h_pct": -61.508204,
+      "mfe_48h_pct": 19.869634,
+      "mae_48h_pct": 153.989661,
+      "matched_control_short_24h_pct": -2.759376,
+      "paired_edge_24h_pp": -48.330757,
+      "matched_control_short_48h_pct": 1.084319,
+      "paired_edge_48h_pp": -62.592523
+    },
+    {
+      "symbol": "GIGGLE_USDT",
+      "signal_time_utc": "2026-12-13T00:00:00+00:00",
+      "entry_reference_open_utc": "2026-12-13T01:00:00+00:00",
+      "status": "OK",
+      "matched_control_count": 3,
+      "matched_control_symbols": [
+        "PONS_USDT",
+        "SHELL_USDT",
+        "STONK_USDT"
+      ],
+      "h3_capture_features": {
+        "prior18_pct": 21.766029,
+        "last6_pct": -5.91224,
+        "relative6_pp": -5.341393,
+        "return24_pct": 14.566929,
+        "asof_quote_turnover24_usdt": 2598433.06
+      },
+      "reference_entry_open": 20.23,
+      "short_24h_pct": 10.430054,
+      "mfe_24h_pct": 10.578349,
+      "mae_24h_pct": 2.867029,
+      "short_48h_pct": 17.449333,
+      "mfe_48h_pct": 19.179436,
+      "mae_48h_pct": 2.867029,
+      "matched_control_short_24h_pct": -2.660534,
+      "paired_edge_24h_pp": 13.090588,
+      "matched_control_short_48h_pct": 1.475269,
+      "paired_edge_48h_pp": 15.974064
+    },
+    {
+      "symbol": "POWER_USDT",
+      "signal_time_utc": "2026-12-13T00:00:00+00:00",
+      "entry_reference_open_utc": "2026-12-13T01:00:00+00:00",
+      "status": "OK",
+      "matched_control_count": 3,
+      "matched_control_symbols": [
+        "PONS_USDT",
+        "JOE_USDT",
+        "RIVER_USDT"
+      ],
+      "h3_capture_features": {
+        "prior18_pct": 22.388376,
+        "last6_pct": -4.376083,
+        "relative6_pp": -3.805236,
+        "return24_pct": 17.032559,
+        "asof_quote_turnover24_usdt": 4300680.27
+      },
+      "reference_entry_open": 0.11158,
+      "short_24h_pct": 4.301846,
+      "mfe_24h_pct": 5.189102,
+      "mae_24h_pct": 55.601362,
+      "short_48h_pct": -14.366374,
+      "mfe_48h_pct": 7.304176,
+      "mae_48h_pct": 55.601362,
+      "matched_control_short_24h_pct": -0.811191,
+      "paired_edge_24h_pp": 5.113037,
+      "matched_control_short_48h_pct": 4.255184,
+      "paired_edge_48h_pp": -18.621558
+    },
+    {
+      "symbol": "STRN_USDT",
+      "signal_time_utc": "2026-12-13T00:00:00+00:00",
+      "entry_reference_open_utc": "2026-12-13T01:00:00+00:00",
+      "status": "OK",
+      "matched_control_count": 3,
+      "matched_control_symbols": [
+        "PONS_USDT",
+        "SHELL_USDT",
+        "STONK_USDT"
+      ],
+      "h3_capture_features": {
+        "prior18_pct": 24.895688,
+        "last6_pct": -4.008909,
+        "relative6_pp": -3.438061,
+        "return24_pct": 19.888734,
+        "asof_quote_turnover24_usdt": 1215057.19
+      },
+      "reference_entry_open": 0.0857,
+      "short_24h_pct": 14.469078,
+      "mfe_24h_pct": 18.553092,
+      "mae_24h_pct": 7.584597,
+      "short_48h_pct": 25.705951,
+      "mfe_48h_pct": 29.066511,
+      "mae_48h_pct": 7.584597,
+      "matched_control_short_24h_pct": -2.660534,
+      "paired_edge_24h_pp": 17.129612,
+      "matched_control_short_48h_pct": 1.475269,
+      "paired_edge_48h_pp": 24.230682
+    }
+  ],
+  "market_errors": {},
+  "source_kind": "MEXC_HISTORICAL_1H_NO_REAL_FILL",
+  "research_only": true,
+  "no_short_orders": true,
+  "no_entry_ranking": true
+}
