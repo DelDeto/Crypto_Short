@@ -1,0 +1,78 @@
+{
+  "protocol_hash": "c8f02e52a40d66cc4d08031edda7847fcf899f4a790e2ddac7c62d445702e892",
+  "hypothesis_id": "M4_H3_RELATIVE_WEAKNESS_MOMENTUM_EXHAUSTION_V1",
+  "source_batch_id": "20261218T20Z",
+  "source_snapshot_sha256": "25f0e73a03d96fca0234de62ad44f8e3571175aeeff6d057c7bd6518e24f5d98",
+  "source_signal_time_utc": "2026-12-18T20:00:00+00:00",
+  "capture_finished_before_entry": true,
+  "settled_at_utc": "2026-12-21T17:55:53.851469+00:00",
+  "outcome_status": "COMPLETE",
+  "outcome_count": 2,
+  "outcome_rows": [
+    {
+      "symbol": "ETCHY_USDT",
+      "signal_time_utc": "2026-12-18T20:00:00+00:00",
+      "entry_reference_open_utc": "2026-12-18T21:00:00+00:00",
+      "status": "OK",
+      "matched_control_count": 3,
+      "matched_control_symbols": [
+        "STAR_USDT",
+        "MMT_USDT",
+        "BAN_USDT"
+      ],
+      "h3_capture_features": {
+        "prior18_pct": 20.07874,
+        "last6_pct": -11.47541,
+        "relative6_pp": -15.291409,
+        "return24_pct": 6.299213,
+        "asof_quote_turnover24_usdt": 450030.36
+      },
+      "reference_entry_open": 0.00526,
+      "short_24h_pct": 10.456274,
+      "mfe_24h_pct": 14.258555,
+      "mae_24h_pct": 29.657795,
+      "short_48h_pct": -113.878327,
+      "mfe_48h_pct": 17.110266,
+      "mae_48h_pct": 124.714829,
+      "matched_control_short_24h_pct": -2.629675,
+      "paired_edge_24h_pp": 13.085949,
+      "matched_control_short_48h_pct": 7.751855,
+      "paired_edge_48h_pp": -121.630182
+    },
+    {
+      "symbol": "STRN_USDT",
+      "signal_time_utc": "2026-12-18T20:00:00+00:00",
+      "entry_reference_open_utc": "2026-12-18T21:00:00+00:00",
+      "status": "OK",
+      "matched_control_count": 3,
+      "matched_control_symbols": [
+        "ICNT_USDT",
+        "BAN_USDT",
+        "STAR_USDT"
+      ],
+      "h3_capture_features": {
+        "prior18_pct": 13.273872,
+        "last6_pct": -2.902578,
+        "relative6_pp": -6.718577,
+        "return24_pct": 9.986009,
+        "asof_quote_turnover24_usdt": 339503.43
+      },
+      "reference_entry_open": 0.0643,
+      "short_24h_pct": 4.96112,
+      "mfe_24h_pct": 10.995334,
+      "mae_24h_pct": 10.808709,
+      "short_48h_pct": 10.497667,
+      "mfe_48h_pct": 13.172628,
+      "mae_48h_pct": 10.808709,
+      "matched_control_short_24h_pct": -1.982917,
+      "paired_edge_24h_pp": 6.944037,
+      "matched_control_short_48h_pct": 4.050624,
+      "paired_edge_48h_pp": 6.447043
+    }
+  ],
+  "market_errors": {},
+  "source_kind": "MEXC_HISTORICAL_1H_NO_REAL_FILL",
+  "research_only": true,
+  "no_short_orders": true,
+  "no_entry_ranking": true
+}
