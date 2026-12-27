@@ -1,0 +1,40 @@
+{
+  "protocol_hash": "c8f02e52a40d66cc4d08031edda7847fcf899f4a790e2ddac7c62d445702e892",
+  "hypothesis_id": "M4_H3_RELATIVE_WEAKNESS_MOMENTUM_EXHAUSTION_V1",
+  "source_batch_id": "20261225T00Z",
+  "source_snapshot_sha256": "79db61c500e472c14002eae16c800c9874f1c20d4999219175a2187ec99cca09",
+  "source_signal_time_utc": "2026-12-25T00:00:00+00:00",
+  "capture_finished_before_entry": true,
+  "settled_at_utc": "2026-12-27T15:21:28.541660+00:00",
+  "outcome_status": "COMPLETE",
+  "outcome_count": 1,
+  "outcome_rows": [
+    {
+      "symbol": "PYBOBO_USDT",
+      "signal_time_utc": "2026-12-25T00:00:00+00:00",
+      "entry_reference_open_utc": "2026-12-25T01:00:00+00:00",
+      "status": "OK",
+      "matched_control_count": 0,
+      "matched_control_symbols": [],
+      "h3_capture_features": {
+        "prior18_pct": 58.264947,
+        "last6_pct": -5.481481,
+        "relative6_pp": -4.690797,
+        "return24_pct": 49.589683,
+        "asof_quote_turnover24_usdt": 358207.45
+      },
+      "reference_entry_open": 0.000508,
+      "short_24h_pct": 23.622047,
+      "mfe_24h_pct": 25.19685,
+      "mae_24h_pct": 4.114173,
+      "short_48h_pct": 25.07874,
+      "mfe_48h_pct": 27.814961,
+      "mae_48h_pct": 4.114173
+    }
+  ],
+  "market_errors": {},
+  "source_kind": "MEXC_HISTORICAL_1H_NO_REAL_FILL",
+  "research_only": true,
+  "no_short_orders": true,
+  "no_entry_ranking": true
+}
